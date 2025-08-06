@@ -1,0 +1,45 @@
+
+
+.sportDetail {
+    background: black;
+    color: white;
+    min-height: 100vh;
+    padding: 50px;
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 50px;
+    margin-bottom: 30px;
+  }
+  
+  .image {
+    width: 400px;
+    height: auto;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    border: 2px solid white;
+  }
+  
+  .description {
+    font-size: 20px;
+    line-height: 1.7;
+    max-width: 800px;
+    margin: 0 auto 30px;
+  }
+  
+  .backButton {
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .backButton:hover {
+    background: gray;
+    color: white;
+  }
+  

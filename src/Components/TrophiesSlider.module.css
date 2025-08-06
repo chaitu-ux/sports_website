@@ -1,0 +1,68 @@
+.trophiesSection {
+
+    margin: 60px auto;
+    padding: 0 20px 40px 20px;
+    max-width: 1500px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px gray;
+  }
+  
+  .headingWrapper {
+    width: 100%;
+    background: black;
+    padding: 20px 0;
+    border-radius: 20px 20px 0 0;
+    text-align: center;
+  }
+  
+  .headingWrapper h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+  }
+  
+  .sliderContainer {
+    margin-top: 20px;
+    padding: 0 20px;
+  }
+  
+  .trophyCard {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+
+  
+  .trophyCard:hover {
+    transform: scale(1.05);
+    background: rgba(0, 0, 0, 0.1);
+  }
+  
+  /* .trophyCard img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  } */
+
+  .trophyCard img {
+    width: 90%;
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  
+  .trophyCard h3 {
+    font-size: 1.2rem;
+    color: black;
+    margin: 0;
+  }
+  

@@ -1,0 +1,77 @@
+.detailsContainer {
+  min-height: 100vh;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  margin: 40px 20px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.detailsContainer h2 {
+  font-size: 2.5rem;
+  color: white;
+  background: black;
+  padding: 12px 24px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.detailsImage {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  max-height: 300px;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  transition: transform 0.4s ease;
+}
+
+.detailsImage:hover {
+  transform: scale(1.05);
+}
+
+.detailsText {
+  font-size: 1.2rem;
+  color: black;
+  margin: 20px 0;
+  max-width: 700px;
+  line-height: 1.7;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.backButton {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 22px;
+  background: linear-gradient(to right, #1da1f2, #0077b6);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 119, 182, 0.5);
+}
+
+.backButton:hover {
+  background: linear-gradient(to right, #0077b6, #1da1f2);
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 6px 25px rgba(0, 119, 182, 0.7);
+}
+.detailsHeading {
+  font-size: 2.5rem;
+  color: white;
+  background: black;
+  padding: 12px 24px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}

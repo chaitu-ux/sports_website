@@ -1,0 +1,35 @@
+.teamContainer {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 2rem;
+  }
+  
+  .teamCard {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 2rem 3rem;
+    color: white;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+  }
+  
+  .teamCard:hover {
+    transform: scale(1.03);
+  }
+  
+  .teamTitle {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+  
+  .teamText {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.85);
+  }
+  

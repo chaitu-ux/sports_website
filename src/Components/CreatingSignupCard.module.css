@@ -1,0 +1,285 @@
+.signupCard {
+    background-color: white;
+    color: black;
+    padding: 40px;
+    max-width: 400px;
+    margin: 100px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  .heading {
+    font-size: 28px;
+    margin-bottom: 30px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .input {
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+  }
+  
+  .input:focus {
+    border-color: gray;
+  }
+  
+  .errorInput {
+    border-color: red;
+  }
+  
+  .errorMsg {
+    color: red;
+    font-size: 12px;
+    margin-top: -8px;
+    margin-bottom: 10px;
+    text-align: left;
+  }
+  
+  .button {
+    background-color: black;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .button:hover {
+    background-color: gray;
+  }
+  .signupContainer {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    margin: 100px auto;
+    text-align: center;
+  }
+  
+  .heading {
+    margin-bottom: 20px;
+    color:white;
+    font-size: 28px;
+  }
+  
+  .signupForm input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid black;
+    border-radius: 6px;
+  }
+  
+  .signupForm button {
+    width: 100%;
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  .signupForm button:hover {
+    background-color: #333;
+  }
+  
+  .loginText {
+    margin-top: 15px;
+    color: black;
+  }
+  
+  .loginLink {
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+  }
+  .signupCard {
+    background-color: white;
+    color: black;
+    padding: 40px;
+    max-width: 400px;
+    margin: 100px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  .heading {
+    font-size: 28px;
+    margin-bottom: 30px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .input {
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+  }
+  
+  .input:focus {
+    border-color: gray;
+  }
+  
+  .errorInput {
+    border-color: red;
+  }
+  
+  .errorMsg {
+    color: red;
+    font-size: 12px;
+    margin-top: -8px;
+    margin-bottom: 10px;
+    text-align: left;
+  }
+  
+  .button {
+    background-color: black;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .button:hover {
+    background-color: gray;
+  }
+  .signupContainer {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    margin: 100px auto;
+    text-align: center;
+    margin-top: 40px;
+  }
+  
+  .heading {
+    /* margin-bottom: 20px; */
+    color:white;
+    font-size: 28px;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    max-width: 300px;
+    margin-top: 80px;
+    border-radius: 15px 15px 0px 0px;
+  }
+  
+  .signupForm input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid black;
+    border-radius: 6px;
+  }
+  
+  .signupForm button {
+    width: 100%;
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  .signupForm button:hover {
+    background-color: #333;
+  }
+  
+  .loginText {
+    margin-top: 15px;
+    color: black;
+  }
+  
+  .loginLink {
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+  }
+    
+  /* Already existing styles above this */
+
+.signupButton {
+  margin-top: 10px;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  margin-left: 12px;
+}
+
+.signupButton:hover {
+  background-color: #333;
+}
+
+/* Social login section */
+.socialLogin {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.socialText {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #666;
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px; /* More gap between icons */
+  margin-top: 10px;
+}
+
+.icon {
+  font-size: 38px;
+  color: #555;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon:hover {
+  color: black;
+  transform: scale(1.2) rotate(10deg); /* Zoom + slight rotation on hover */
+}
