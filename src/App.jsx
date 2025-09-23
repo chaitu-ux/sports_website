@@ -1,13 +1,13 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import Navbar from "./components/Navbar";
-import Home from "./Pages/Home";
-import Event from "./Pages/Event";
-import About from "./Pages/AboutUs";
-import Contact from "./Pages/Contact";
-import Login from "./Pages/Login";
-import Signup from "./Pages/Signup";
-import Team from "./Pages/Team"; 
+import Navbar from "./components/layout/Navbar";
+import Home from "./pages/Home/Home";
+import Event from "./pages/Event/Event";
+import About from "./pages/About/AboutUs";
+import Contact from "./pages/Contact/Contact";
+import Login from "./pages/Login/Login";
+import Signup from "./pages/Signup/Signup";
+import Team from "./pages/Team/Team"; 
 // import PlayerInfo from "./components/PlayerInfo/PlayerInfo";
 
 
@@ -15,14 +15,14 @@ import Team from "./Pages/Team";
 
 
 // Sports Detail Pages
-import Football from "./Pages/SportsDetails/Football";
-import Basketball from "./Pages/SportsDetails/Basketball";
-import Cricket from "./Pages/SportsDetails/Cricket";
-import Badminton from "./Pages/SportsDetails/Badminton";
-import Hockey from "./Pages/SportsDetails/Hockey";
-import Archery from "./Pages/SportsDetails/Archery";
-import Boxing from "./Pages/SportsDetails/Boxing";
-import Rugby from "./Pages/SportsDetails/Rugby";
+import Football from "./features/sports/details/Football";
+import Basketball from "./features/sports/details/Basketball";
+import Cricket from "./features/sports/details/Cricket";
+import Badminton from "./features/sports/details/Badminton";
+import Hockey from "./features/sports/details/Hockey";
+import Archery from "./features/sports/details/Archery";
+import Boxing from "./features/sports/details/Boxing";
+import Rugby from "./features/sports/details/Rugby";
 
 
 const App = () => {

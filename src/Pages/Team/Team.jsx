@@ -1,9 +1,9 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import PlayerInfo from "./Teams/PlayerInfo";
-import Coaches from "./Teams/Coaches";
-import TeamStats from "./Teams/TeamStats";
-import RegisterTeam from "./Teams/RegisterTeam";
+import PlayerInfo from "../../features/teams/PlayerInfo";
+import Coaches from "../../features/teams/Coaches";
+import TeamStats from "../../features/teams/TeamStats";
+import RegisterTeam from "../../features/teams/RegisterTeam";
 
 const Team = () => {
   return (

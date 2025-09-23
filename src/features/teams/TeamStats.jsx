@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./TeamStacts.module.css";
-import Footer from "../../Components/Footer";
+import Footer from "../../components/layout/Footer";
 import {
   PieChart,
   Pie,

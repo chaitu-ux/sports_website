@@ -1,5 +1,5 @@
 import React from "react";
-import CreatingSignupCard from "../Components/CreatingSignupCard";
+import CreatingSignupCard from "../../components/auth/CreatingSignupCard";
 
 const Signup = () => {
   return (

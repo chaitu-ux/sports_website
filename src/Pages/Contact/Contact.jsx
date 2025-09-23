@@ -1,5 +1,5 @@
-import ContactSection from "../components/ContactSection";
-import Footer from "../Components/Footer";
+import ContactSection from "../../components/sections/ContactSection";
+import Footer from "../../components/layout/Footer";
 const Contact = () => {
   return (
     <div>

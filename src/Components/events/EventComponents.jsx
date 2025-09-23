@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import eventData from '../eventdata/eventData';
+import eventData from '../../data/eventData';
 import styles from './Event.module.css'; 
 
 

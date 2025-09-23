@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./Coaches.module.css";
-import Footer from "../../Components/Footer";
+import Footer from "../../components/layout/Footer";
 
 const coaches = [
   {

@@ -1,9 +1,6 @@
-
-
-
 import React from "react";
-import AboutUs from "../Components/AboutContent";
-import Footer from "../Components/Footer"; 
+import AboutUs from "../../components/sections/AboutContent";
+import Footer from "../../components/layout/Footer"; 
 const About = () => {
   return (
     <div>

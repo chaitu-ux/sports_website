@@ -1,7 +1,7 @@
 import React from "react";
 import { playerData } from "../../data/playerData";
-import styles from "../../Components/PlayerInfo/PlayerInfo.module.css"
-import Footer from "../../Components/Footer";
+import styles from "../../components/player/PlayerInfo.module.css"
+import Footer from "../../components/layout/Footer";
 
 
 const PlayerInfo = () => {
