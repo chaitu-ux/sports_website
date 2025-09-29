@@ -1,6 +1,6 @@
 import React from "react";
 // import LoginCard from "../../components/auth/LoginCard"; 
-import CreateAccountCard from "../../components/auth/CreateAccountCard";
+import CreateAccountCard from "../../Components/auth/CreateAccountCard";
 
 const Login = () => {
   return (

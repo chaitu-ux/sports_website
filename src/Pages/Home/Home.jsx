@@ -1,8 +1,8 @@
 import React from "react";
-import ImageSlider from "../../components/sliders/ImageSlider";
-import SportsTypes from "../../components/sports/SportsTypes";
-import TrophiesSlider from "../../components/sliders/TrophiesSlider";
-import Footer from "../../components/layout/Footer";
+import ImageSlider from "../../Components/sliders/ImageSlider";
+import SportsTypes from "../../Components/sports/SportsTypes";
+import TrophiesSlider from "../../Components/sliders/TrophiesSlider";
+import Footer from "../../Components/layout/Footer";
 
 
 const Home = () => {

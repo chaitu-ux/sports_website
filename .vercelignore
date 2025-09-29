@@ -1,0 +1,38 @@
+# Version control and editor settings
+.git
+.gitignore
+.vscode/
+.vercel/
+
+# Dependencies and local build output (Vercel will build on the server)
+node_modules/
+dist/
+
+# Caches and temp files
+.cache/
+.tmp/
+tmp/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tests and coverage
+coverage/
+cypress/
+**/__tests__/**
+**/*.test.*
+**/*.spec.*
+
+# Environment files (configure in Vercel dashboard instead)
+.env
+.env.*
+!.env.example
+
+# Swap files
+*.swp
+*.swo

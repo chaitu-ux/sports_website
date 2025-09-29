@@ -1,17 +1,14 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import Navbar from "./components/layout/Navbar";
-import Home from "./pages/Home/Home";
-import Event from "./pages/Event/Event";
-import About from "./pages/About/AboutUs";
-import Contact from "./pages/Contact/Contact";
-import Login from "./pages/Login/Login";
-import Signup from "./pages/Signup/Signup";
-import Team from "./pages/Team/Team"; 
+import Navbar from "./Components/layout/Navbar";
+import Home from "./Pages/Home/Home";
+import Event from "./Pages/Event/Event";
+import About from "./Pages/About/AboutUs";
+import Contact from "./Pages/Contact/Contact";
+import Login from "./Pages/Login/Login";
+import Signup from "./Pages/Signup/Signup";
+import Team from "./Pages/Team/Team";
 // import PlayerInfo from "./components/PlayerInfo/PlayerInfo";
-
-
-
 
 
 // Sports Detail Pages
